@@ -1,0 +1,361 @@
+{
+ "shape": [
+  72,
+  92,
+  77
+ ],
+ "order": "x fastest (Fortran order)",
+ "voxel_mm": 2,
+ "origin_mm": [
+  71.5,
+  -107.5,
+  -69.5
+ ],
+ "step_mm": [
+  -2.0,
+  2.0,
+  2.0
+ ],
+ "space": "MNI152 (x right, y front, z up)",
+ "labels": {
+  "1": {
+   "name": "Frontal Pole",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "2": {
+   "name": "Insular Cortex",
+   "part": "insula",
+   "kind": "cortex"
+  },
+  "3": {
+   "name": "Superior Frontal Gyrus",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "4": {
+   "name": "Middle Frontal Gyrus",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "5": {
+   "name": "Inferior Frontal Gyrus, pars triangularis",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "6": {
+   "name": "Inferior Frontal Gyrus, pars opercularis",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "7": {
+   "name": "Precentral Gyrus",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "8": {
+   "name": "Temporal Pole",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "9": {
+   "name": "Superior Temporal Gyrus, anterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "10": {
+   "name": "Superior Temporal Gyrus, posterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "11": {
+   "name": "Middle Temporal Gyrus, anterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "12": {
+   "name": "Middle Temporal Gyrus, posterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "13": {
+   "name": "Middle Temporal Gyrus, temporooccipital part",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "14": {
+   "name": "Inferior Temporal Gyrus, anterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "15": {
+   "name": "Inferior Temporal Gyrus, posterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "16": {
+   "name": "Inferior Temporal Gyrus, temporooccipital part",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "17": {
+   "name": "Postcentral Gyrus",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "18": {
+   "name": "Superior Parietal Lobule",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "19": {
+   "name": "Supramarginal Gyrus, anterior division",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "20": {
+   "name": "Supramarginal Gyrus, posterior division",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "21": {
+   "name": "Angular Gyrus",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "22": {
+   "name": "Lateral Occipital Cortex, superior division",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "23": {
+   "name": "Lateral Occipital Cortex, inferior division",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "24": {
+   "name": "Intracalcarine Cortex",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "25": {
+   "name": "Frontal Medial Cortex",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "26": {
+   "name": "Juxtapositional Lobule Cortex (supplementary motor cortex)",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "27": {
+   "name": "Subcallosal Cortex",
+   "part": "limbic",
+   "kind": "cortex"
+  },
+  "28": {
+   "name": "Paracingulate Gyrus",
+   "part": "limbic",
+   "kind": "cortex"
+  },
+  "29": {
+   "name": "Cingulate Gyrus, anterior division",
+   "part": "limbic",
+   "kind": "cortex"
+  },
+  "30": {
+   "name": "Cingulate Gyrus, posterior division",
+   "part": "limbic",
+   "kind": "cortex"
+  },
+  "31": {
+   "name": "Precuneous Cortex",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "32": {
+   "name": "Cuneal Cortex",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "33": {
+   "name": "Frontal Orbital Cortex",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "34": {
+   "name": "Parahippocampal Gyrus, anterior division",
+   "part": "limbic",
+   "kind": "cortex"
+  },
+  "35": {
+   "name": "Parahippocampal Gyrus, posterior division",
+   "part": "limbic",
+   "kind": "cortex"
+  },
+  "36": {
+   "name": "Lingual Gyrus",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "37": {
+   "name": "Temporal Fusiform Cortex, anterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "38": {
+   "name": "Temporal Fusiform Cortex, posterior division",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "39": {
+   "name": "Temporal Occipital Fusiform Cortex",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "40": {
+   "name": "Occipital Fusiform Gyrus",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "41": {
+   "name": "Frontal Operculum Cortex",
+   "part": "frontal",
+   "kind": "cortex"
+  },
+  "42": {
+   "name": "Central Opercular Cortex",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "43": {
+   "name": "Parietal Operculum Cortex",
+   "part": "parietal",
+   "kind": "cortex"
+  },
+  "44": {
+   "name": "Planum Polare",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "45": {
+   "name": "Heschl's Gyrus",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "46": {
+   "name": "Planum Temporale",
+   "part": "temporal",
+   "kind": "cortex"
+  },
+  "47": {
+   "name": "Supracalcarine Cortex",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "48": {
+   "name": "Occipital Pole",
+   "part": "occipital",
+   "kind": "cortex"
+  },
+  "49": {
+   "name": "thalamus",
+   "part": "thalamus",
+   "kind": "deep",
+   "hemi": "L"
+  },
+  "50": {
+   "name": "caudate",
+   "part": "basal",
+   "kind": "deep",
+   "hemi": "L"
+  },
+  "51": {
+   "name": "putamen",
+   "part": "basal",
+   "kind": "deep",
+   "hemi": "L"
+  },
+  "52": {
+   "name": "pallidum",
+   "part": "basal",
+   "kind": "deep",
+   "hemi": "L"
+  },
+  "53": {
+   "name": "brainstem",
+   "part": "brainstem",
+   "kind": "hindbrain",
+   "hemi": "M"
+  },
+  "54": {
+   "name": "hippocampus",
+   "part": "hippocampus",
+   "kind": "deep",
+   "hemi": "L"
+  },
+  "55": {
+   "name": "amygdala",
+   "part": "amygdala",
+   "kind": "deep",
+   "hemi": "L"
+  },
+  "56": {
+   "name": "accumbens",
+   "part": "accumbens",
+   "kind": "deep",
+   "hemi": "L"
+  },
+  "57": {
+   "name": "thalamus",
+   "part": "thalamus",
+   "kind": "deep",
+   "hemi": "R"
+  },
+  "58": {
+   "name": "caudate",
+   "part": "basal",
+   "kind": "deep",
+   "hemi": "R"
+  },
+  "59": {
+   "name": "putamen",
+   "part": "basal",
+   "kind": "deep",
+   "hemi": "R"
+  },
+  "60": {
+   "name": "pallidum",
+   "part": "basal",
+   "kind": "deep",
+   "hemi": "R"
+  },
+  "61": {
+   "name": "hippocampus",
+   "part": "hippocampus",
+   "kind": "deep",
+   "hemi": "R"
+  },
+  "62": {
+   "name": "amygdala",
+   "part": "amygdala",
+   "kind": "deep",
+   "hemi": "R"
+  },
+  "63": {
+   "name": "accumbens",
+   "part": "accumbens",
+   "kind": "deep",
+   "hemi": "R"
+  },
+  "64": {
+   "name": "cerebellum",
+   "part": "cerebellum",
+   "kind": "hindbrain"
+  }
+ },
+ "sources": [
+  "Harvard-Oxford cortical and subcortical atlases (FSL), max-probability maps, 25% threshold",
+  "Diedrichsen et al. 2009 probabilistic atlas of the human cerebellum, most probable labels"
+ ]
+}

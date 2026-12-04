@@ -5,12 +5,14 @@ window.Feather = (() => {
     { id: 'discover', name: 'Neuron Silencing Screen', sub: 'switch off a neuron', icon: 'i-fly', href: 'discover/' },
     { id: 'disease', name: 'Parkinson\u2019s', sub: 'brain disease', icon: 'i-pulse2', href: 'disease/' },
     { id: 'flies', name: 'Vivarium', sub: 'Fly and her behaviours', icon: 'i-fly', href: 'flies/' },
+    { id: 'brains', name: 'Brain anatomy', sub: 'human · fly · worm', icon: 'i-brain', href: 'brains/' },
     { id: 'atlas', name: 'Fly Atlas', sub: 'regions · cell types', icon: 'i-layers', href: 'library/' },
     { id: 'worm', name: 'The worm', sub: 'C. elegans', icon: 'i-worm', href: 'worm/' },
     { id: 'next', name: 'What\u2019s next', sub: 'the plan', icon: 'i-next', href: 'next/' },
   ];
   const DEFS = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>`
     + `<symbol id="i-house" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></symbol>`
+    + `<symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 5.5a3.5 3.5 0 0 0-6.6-1.6A3.5 3.5 0 0 0 3.5 10a3.5 3.5 0 0 0 1.6 5.6A3.5 3.5 0 0 0 12 18.5zM12 5.5a3.5 3.5 0 0 1 6.6-1.6 3.5 3.5 0 0 1 1.9 6.1 3.5 3.5 0 0 1-1.6 5.6A3.5 3.5 0 0 1 12 18.5M12 5.5v15"/></symbol>`
     + `<symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 3h4M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/></symbol>`
     + `<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></symbol>`
     + `<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 6h16v9H9l-5 4V6z"/></symbol>`
@@ -140,6 +142,13 @@ window.Feather = (() => {
       { el: '#big', t: 'The score', b: 'How closely the prediction matched the real brain, compared with a random guess.' },
       { el: '#overlay', t: 'See it', b: 'Predicted and real positions drawn on top of each other.' },
       { el: '#tbl', t: 'Region by region', b: 'Where the prediction did well and where it missed.' },
+    ],
+    brains: [
+      { t: 'Brain anatomy', b: 'Turn a real brain around and click its parts to learn what each one does. Start with the human brain from your course.' },
+      { el: '#orgs', t: 'Pick an animal', b: 'Human, fruit fly and worm (the rat is coming). Compare how different brains do the same jobs.' },
+      { el: '#view', t: 'Turn and click', b: 'Drag to turn the brain, scroll or pinch to zoom, click a part to read about it. "See inside" makes the outer layer see-through.' },
+      { el: '#modes', t: 'Find it', b: 'Switch to the quiz: the lab names a part, you find it on the brain.' },
+      { el: '#compare', t: 'Same jobs, different brains', b: 'How a human, rat, fly and worm handle seeing, smelling, memory, reward and movement.' },
     ],
     worm: [
       { t: 'Meet the worm', b: 'C. elegans is a 1 mm roundworm and the first animal whose whole wiring diagram was mapped. All 302 of its neurons are here.' },
